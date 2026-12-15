@@ -1,0 +1,220 @@
+{
+  "databaseName": "SportMatchDb",
+  "vietnamDate": "2026-11-28",
+  "totals": {
+    "usersCount": 82,
+    "bookingsCount": 101,
+    "venuesCount": 58,
+    "voucherCampaigns": 0,
+    "voucherUses": 0,
+    "courtTypes": 0,
+    "enabledBankAccounts": 0
+  },
+  "roles": [
+    {
+      "role": "admin",
+      "total": 1,
+      "active": 1
+    },
+    {
+      "role": "customer",
+      "total": 25,
+      "active": 10
+    },
+    {
+      "role": "employee",
+      "total": 54,
+      "active": 3
+    },
+    {
+      "role": "owner",
+      "total": 2,
+      "active": 2
+    }
+  ],
+  "checks": [
+    {
+      "code": "ActiveBookingSlotCountMismatch",
+      "severity": "error",
+      "count": 0
+    },
+    {
+      "code": "ActiveCourtInvalidPrice",
+      "severity": "error",
+      "count": 0
+    },
+    {
+      "code": "ActiveEmployeeMissingProfile",
+      "severity": "error",
+      "count": 0
+    },
+    {
+      "code": "ApprovedCancellationVoucherNotReleased",
+      "severity": "error",
+      "count": 0
+    },
+    {
+      "code": "BookingNonpositiveTotal",
+      "severity": "error",
+      "count": 0
+    },
+    {
+      "code": "BookingSlotWrongCourtDateHour",
+      "severity": "error",
+      "count": 0
+    },
+    {
+      "code": "CancellationApprovalStateMismatch",
+      "severity": "error",
+      "count": 0
+    },
+    {
+      "code": "CancelledBookingRetainsSlots",
+      "severity": "error",
+      "count": 0
+    },
+    {
+      "code": "DisabledOrUntrustedCheckConstraints",
+      "severity": "error",
+      "count": 0
+    },
+    {
+      "code": "EnabledForeignOrUntrustedConstraints",
+      "severity": "error",
+      "count": 0
+    },
+    {
+      "code": "RefundExceedsDiscountedTotal",
+      "severity": "error",
+      "count": 0
+    },
+    {
+      "code": "RefundRecordedWithoutApprovedPaidCancellation",
+      "severity": "error",
+      "count": 0
+    },
+    {
+      "code": "SlotOverlapsCourtBlock",
+      "severity": "error",
+      "count": 0
+    },
+    {
+      "code": "SocialPaidStateMismatch",
+      "severity": "error",
+      "count": 0
+    },
+    {
+      "code": "SocialRefundExceedsTotal",
+      "severity": "error",
+      "count": 0
+    },
+    {
+      "code": "StaffProfileUserNotEmployee",
+      "severity": "error",
+      "count": 0
+    },
+    {
+      "code": "StaffVenueOwnerMismatch",
+      "severity": "error",
+      "count": 0
+    },
+    {
+      "code": "SubmissionMultiplePendingPerVenue",
+      "severity": "error",
+      "count": 0
+    },
+    {
+      "code": "TournamentPaidStateMismatch",
+      "severity": "error",
+      "count": 0
+    },
+    {
+      "code": "TournamentRefundExceedsTotal",
+      "severity": "error",
+      "count": 0
+    },
+    {
+      "code": "TransferCurrentProofMissingOrForeign",
+      "severity": "error",
+      "count": 0
+    },
+    {
+      "code": "TransferPaidStateMismatch",
+      "severity": "error",
+      "count": 0
+    },
+    {
+      "code": "UnpaidBookingHasPositiveRefund",
+      "severity": "error",
+      "count": 0
+    },
+    {
+      "code": "VenueInvalidOpeningHours",
+      "severity": "error",
+      "count": 0
+    },
+    {
+      "code": "VoucherGlobalLimitExceeded",
+      "severity": "error",
+      "count": 0
+    },
+    {
+      "code": "VoucherPerCustomerLimitExceeded",
+      "severity": "error",
+      "count": 0
+    },
+    {
+      "code": "VoucherReleaseWithoutApprovedCancellation",
+      "severity": "error",
+      "count": 0
+    },
+    {
+      "code": "VoucherSnapshotTotalMismatch",
+      "severity": "error",
+      "count": 0
+    },
+    {
+      "code": "PublicVenueNoCoverImage",
+      "severity": "info",
+      "count": 1
+    },
+    {
+      "code": "UserRegistrationDateMissing",
+      "severity": "info",
+      "count": 59
+    },
+    {
+      "code": "PublicVenueHasNoActiveCourt",
+      "severity": "warning",
+      "count": 0
+    },
+    {
+      "code": "PublicVenueMissingAddressSportPhone",
+      "severity": "warning",
+      "count": 0
+    }
+  ],
+  "classification": {
+    "knownSeederIdentities": 8,
+    "testLabeledUserCandidates": 58,
+    "testLabeledVenueCandidates": 41,
+    "publiclyVisibleTestLabeledVenueCandidates": 0
+  },
+  "demoReadiness": [
+    {
+      "day": "2026-11-28",
+      "activePrimaryVenueBookings": 2,
+      "primaryVenueShifts": 3,
+      "enabledSocialEvents": 0,
+      "enabledTournamentEvents": 1
+    },
+    {
+      "day": "2026-11-29",
+      "activePrimaryVenueBookings": 2,
+      "primaryVenueShifts": 3,
+      "enabledSocialEvents": 0,
+      "enabledTournamentEvents": 1
+    }
+  ],
+  "latestMigration": "20261127215728_RoleCourtTypesStep7"
+}

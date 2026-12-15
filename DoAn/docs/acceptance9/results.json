@@ -1,0 +1,149 @@
+{
+  "date": "2026-11-27",
+  "scope": "Firebase Authentication bước 9: nghiệm thu kỹ thuật và bàn giao",
+  "flutter": {
+    "passed": 1592,
+    "skipped": 1,
+    "failed": 0,
+    "command": "flutter test --no-pub --concurrency=4 --reporter expanded"
+  },
+  "flutter_result": "1.592 đạt, 0 lỗi; 1 ca live bỏ qua theo cấu hình (không thay cho thử hai thiết bị).",
+  "business_http": [
+    {
+      "seconds": 12,
+      "exit": 0,
+      "suite": "staff",
+      "passed": 49
+    },
+    {
+      "seconds": 346,
+      "exit": 0,
+      "suite": "venue-review",
+      "passed": 43
+    },
+    {
+      "seconds": 106,
+      "exit": 0,
+      "suite": "social",
+      "passed": 68
+    },
+    {
+      "seconds": 29,
+      "exit": 0,
+      "suite": "tournament",
+      "passed": 101
+    },
+    {
+      "seconds": 3,
+      "exit": 0,
+      "suite": "communication",
+      "passed": 28
+    },
+    {
+      "seconds": 74,
+      "exit": 0,
+      "suite": "reports-realtime",
+      "passed": 29
+    },
+    {
+      "seconds": 134,
+      "exit": 0,
+      "suite": "account",
+      "passed": 36
+    }
+  ],
+  "additional_http": [
+    {
+      "suite": "session-lifecycle",
+      "passed": 27
+    },
+    {
+      "suite": "firebase-and-legacy",
+      "passed": 14
+    }
+  ],
+  "http_total": 395,
+  "sql": [
+    {
+      "exit": 0,
+      "suite": "communication",
+      "passed": 13
+    },
+    {
+      "exit": 0,
+      "suite": "realtime",
+      "passed": 13
+    },
+    {
+      "exit": 0,
+      "suite": "push",
+      "passed": 43
+    },
+    {
+      "exit": 0,
+      "suite": "firebase-auth",
+      "passed": 44
+    },
+    {
+      "exit": 0,
+      "suite": "google-link",
+      "passed": 48
+    },
+    {
+      "exit": 0,
+      "suite": "email-migration",
+      "passed": 52
+    },
+    {
+      "exit": 0,
+      "suite": "sessions",
+      "passed": 31
+    }
+  ],
+  "sql_total": 244,
+  "backup": {
+    "copy_only": true,
+    "checksum": true,
+    "verifyonly": true,
+    "isolated_restore": true,
+    "restored_migrations": 23
+  },
+  "manual_pending": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07",
+    "M08"
+  ],
+  "apk_result": "APK debug build đạt; ARM32, ARM64 và x86_64; chưa cài bản mới trên máy thật. URL mặc định dành cho máy ảo.",
+  "analyze": {
+    "exit": 0,
+    "result": "No issues found!",
+    "seconds": 5.4
+  },
+  "apk": {
+    "path": "D:\\PTUDDD\\test_do_an\\build\\app\\outputs\\flutter-apk\\app-debug.apk",
+    "debug": true,
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86_64"
+    ],
+    "bytes": 251147722,
+    "sha256": "6e6cd3965cd74d2932a1b1233b48d6a5da203be9e0373f84ba70f3449974bf60",
+    "installed": false,
+    "physical_device_requires_lan_url": true,
+    "signature_verified": true,
+    "signature_scheme": "v2"
+  },
+  "word_review": {
+    "pages": 5,
+    "a4_portrait": true,
+    "font": "Times New Roman",
+    "visual_review": "All five final pages inspected; no clipped text or split rows."
+  },
+  "architecture_review": "Five nodes/six orthogonal routes; no lines through node interiors; PNG visually inspected."
+}

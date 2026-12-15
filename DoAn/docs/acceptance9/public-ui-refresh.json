@@ -1,0 +1,91 @@
+{
+  "scope": "Public UI refresh, no payment feature migration",
+  "regression_runs": [
+    {
+      "passed": 97,
+      "log": "D:\\PTUDDD\\test_do_an\\build\\role_actions_tmp\\ui-refresh-regression.log"
+    },
+    {
+      "passed": 79,
+      "log": "D:\\PTUDDD\\test_do_an\\build\\role_actions_tmp\\ui-refresh-final-tests.log"
+    },
+    {
+      "passed": 30,
+      "log": "build/role_actions_tmp/ui-refresh-cover-final.log"
+    }
+  ],
+  "changed_files": [
+    "lib/auth/demo_operations_session.dart",
+    "lib/main.dart",
+    "lib/online/communication_views.dart",
+    "lib/online/online_booking_screen.dart",
+    "lib/online/social_customer_views.dart",
+    "lib/online/staff_views.dart",
+    "lib/push/push_views.dart",
+    "lib/screens/account_screen.dart",
+    "lib/screens/activities_screen.dart",
+    "lib/screens/admin_account_screen.dart",
+    "lib/screens/admin_dashboard_screen.dart",
+    "lib/screens/admin_facility_review_screen.dart",
+    "lib/screens/admin_management_screen.dart",
+    "lib/screens/admin_review_widgets.dart",
+    "lib/screens/admin_system_report_screen.dart",
+    "lib/screens/auth_screen.dart",
+    "lib/screens/booking_screen.dart",
+    "lib/screens/chat_screen.dart",
+    "lib/screens/customer_account_views.dart",
+    "lib/screens/customer_cancellation_screen.dart",
+    "lib/screens/customer_checkout_screen.dart",
+    "lib/screens/customer_discovery_screen.dart",
+    "lib/screens/customer_forum_views.dart",
+    "lib/screens/customer_social_screen.dart",
+    "lib/screens/customer_tournament_checkout_screen.dart",
+    "lib/screens/customer_venue_detail_screen.dart",
+    "lib/screens/demo_account_screens.dart",
+    "lib/screens/events_screen.dart",
+    "lib/screens/facilities_screen.dart",
+    "lib/screens/finance_screen.dart",
+    "lib/screens/firebase_email_screen.dart",
+    "lib/screens/home_screen.dart",
+    "lib/screens/management_screen.dart",
+    "lib/screens/owner_facility_edit_list_screen.dart",
+    "lib/screens/owner_management_views.dart",
+    "lib/screens/owner_management_widgets.dart",
+    "lib/screens/owner_tabs_screen.dart",
+    "lib/screens/owner_verification_screen.dart",
+    "lib/screens/recovery_screen.dart",
+    "lib/screens/registration_screen.dart",
+    "lib/screens/reviews_screen.dart",
+    "lib/screens/settlement_screen.dart",
+    "lib/screens/venue_claims_screen.dart",
+    "lib/screens/workflow_screen.dart",
+    "lib/venues/venue_catalog.dart",
+    "lib/widgets/venue_image.dart",
+    "test/communication_api_test.dart"
+  ],
+  "new_test": "test/public_ui_review_test.dart",
+  "apk_rebuilt": false,
+  "reason": "Low free space on C; existing acceptance APK predates these UI edits.",
+  "analyze": {
+    "exit": 0,
+    "result": "No issues found",
+    "log": "build/role_actions_tmp/ui-refresh-verified-analyze.log"
+  },
+  "followup": {
+    "passed": 23,
+    "parallel_attempt": "Out of memory; superseded by sequential pass",
+    "log": "build/role_actions_tmp/ui-followup-sequential.log",
+    "changes": [
+      "Hide customer home name and remove its row",
+      "White explore bell",
+      "No toolbar chat/bell on account profiles; menu entries remain"
+    ],
+    "admin_layout_restored": false,
+    "apk_rebuilt": false,
+    "analyze": {
+      "exit": 0,
+      "result": "No issues found",
+      "log": "build/role_actions_tmp/ui-followup-analyze.log"
+    }
+  }
+}

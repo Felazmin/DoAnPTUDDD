@@ -1,0 +1,26 @@
+{
+  "directory": "D:\\PTUDDD\\SportMatch_Backups\\acceptance9_20261127_51f6cdde",
+  "source_files": 814,
+  "files": [
+    {
+      "name": "BAN_GIAO.txt",
+      "bytes": 1427,
+      "sha256": "260b3bbf19da1ca71be959a7259372123b4fbec9a794da5f11f36e9398885480"
+    },
+    {
+      "name": "source.zip",
+      "bytes": 30009102,
+      "sha256": "fd7c6bdc19cde50a597818c038072a25b721966f311975dea9f8b7869e42fee2"
+    },
+    {
+      "name": "SportMatchDb.bak",
+      "bytes": 22111744,
+      "sha256": "27b60dbe53a98936bd43560db2427b3f72152e165a40d2a859cf067d4f64d946"
+    },
+    {
+      "name": "uploads.zip",
+      "bytes": 105576,
+      "sha256": "2e625314be7e3e422b7a7417380a05b896eeebfa6db2e728208481a379fdca16"
+    }
+  ]
+}

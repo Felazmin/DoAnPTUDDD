@@ -1,0 +1,15 @@
+{
+  "database": "SportMatchDb",
+  "roots": {
+    "uploads": "D:\\PTUDDD\\apiSportMatch\\SportMatchAPI\\App_Data\\uploads",
+    "bookingProofs": "D:\\PTUDDD\\apiSportMatch\\SportMatchAPI\\App_Data\\booking-proofs"
+  },
+  "checked": 148,
+  "byCategory": {
+    "media": 80,
+    "social": 30,
+    "tournament": 36,
+    "chat": 2
+  },
+  "issues": []
+}

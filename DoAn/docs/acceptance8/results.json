@@ -1,0 +1,302 @@
+{
+  "date": "2026-11-28",
+  "timezone": "Asia/Saigon",
+  "scope": "Experience synchronization step 8",
+  "flutter": {
+    "passed": 1653,
+    "failed": 0,
+    "skipped": 1,
+    "skippedCase": "two real Flutter SignalR clients synchronize one account through SQL API (explicit live mode only)",
+    "log": "D:\\PTUDDD\\test_do_an\\build\\role_actions_tmp\\step8-full-flutter-final.log"
+  },
+  "analysis": {
+    "result": "No issues found",
+    "log": "D:\\PTUDDD\\test_do_an\\build\\role_actions_tmp\\step8-analyze.log"
+  },
+  "http": {
+    "passed": 138,
+    "failedSuites": 0,
+    "suites": [
+      {
+        "exit": 0,
+        "log": "C:\\Users\\Minh Phat\\Documents\\New project\\step8_acceptance\\booking-payment.log",
+        "suite": "booking-payment",
+        "passed": 43
+      },
+      {
+        "exit": 0,
+        "log": "C:\\Users\\Minh Phat\\Documents\\New project\\step8_acceptance\\vouchers.log",
+        "suite": "vouchers",
+        "passed": 51
+      },
+      {
+        "exit": 0,
+        "log": "C:\\Users\\Minh Phat\\Documents\\New project\\step8_acceptance\\roles.log",
+        "suite": "roles",
+        "passed": 33
+      },
+      {
+        "exit": 0,
+        "log": "C:\\Users\\Minh Phat\\Documents\\New project\\step8_acceptance\\concurrency.log",
+        "suite": "concurrency",
+        "passed": 11
+      }
+    ]
+  },
+  "database": {
+    "databaseName": "SportMatchDb",
+    "vietnamDate": "2026-11-28",
+    "totals": {
+      "usersCount": 82,
+      "bookingsCount": 101,
+      "venuesCount": 58,
+      "voucherCampaigns": 0,
+      "voucherUses": 0,
+      "courtTypes": 0,
+      "enabledBankAccounts": 0
+    },
+    "roles": [
+      {
+        "role": "admin",
+        "total": 1,
+        "active": 1
+      },
+      {
+        "role": "customer",
+        "total": 25,
+        "active": 10
+      },
+      {
+        "role": "employee",
+        "total": 54,
+        "active": 3
+      },
+      {
+        "role": "owner",
+        "total": 2,
+        "active": 2
+      }
+    ],
+    "checks": [
+      {
+        "code": "ActiveBookingSlotCountMismatch",
+        "severity": "error",
+        "count": 0
+      },
+      {
+        "code": "ActiveCourtInvalidPrice",
+        "severity": "error",
+        "count": 0
+      },
+      {
+        "code": "ActiveEmployeeMissingProfile",
+        "severity": "error",
+        "count": 0
+      },
+      {
+        "code": "ApprovedCancellationVoucherNotReleased",
+        "severity": "error",
+        "count": 0
+      },
+      {
+        "code": "BookingNonpositiveTotal",
+        "severity": "error",
+        "count": 0
+      },
+      {
+        "code": "BookingSlotWrongCourtDateHour",
+        "severity": "error",
+        "count": 0
+      },
+      {
+        "code": "CancellationApprovalStateMismatch",
+        "severity": "error",
+        "count": 0
+      },
+      {
+        "code": "CancelledBookingRetainsSlots",
+        "severity": "error",
+        "count": 0
+      },
+      {
+        "code": "DisabledOrUntrustedCheckConstraints",
+        "severity": "error",
+        "count": 0
+      },
+      {
+        "code": "EnabledForeignOrUntrustedConstraints",
+        "severity": "error",
+        "count": 0
+      },
+      {
+        "code": "RefundExceedsDiscountedTotal",
+        "severity": "error",
+        "count": 0
+      },
+      {
+        "code": "RefundRecordedWithoutApprovedPaidCancellation",
+        "severity": "error",
+        "count": 0
+      },
+      {
+        "code": "SlotOverlapsCourtBlock",
+        "severity": "error",
+        "count": 0
+      },
+      {
+        "code": "SocialPaidStateMismatch",
+        "severity": "error",
+        "count": 0
+      },
+      {
+        "code": "SocialRefundExceedsTotal",
+        "severity": "error",
+        "count": 0
+      },
+      {
+        "code": "StaffProfileUserNotEmployee",
+        "severity": "error",
+        "count": 0
+      },
+      {
+        "code": "StaffVenueOwnerMismatch",
+        "severity": "error",
+        "count": 0
+      },
+      {
+        "code": "SubmissionMultiplePendingPerVenue",
+        "severity": "error",
+        "count": 0
+      },
+      {
+        "code": "TournamentPaidStateMismatch",
+        "severity": "error",
+        "count": 0
+      },
+      {
+        "code": "TournamentRefundExceedsTotal",
+        "severity": "error",
+        "count": 0
+      },
+      {
+        "code": "TransferCurrentProofMissingOrForeign",
+        "severity": "error",
+        "count": 0
+      },
+      {
+        "code": "TransferPaidStateMismatch",
+        "severity": "error",
+        "count": 0
+      },
+      {
+        "code": "UnpaidBookingHasPositiveRefund",
+        "severity": "error",
+        "count": 0
+      },
+      {
+        "code": "VenueInvalidOpeningHours",
+        "severity": "error",
+        "count": 0
+      },
+      {
+        "code": "VoucherGlobalLimitExceeded",
+        "severity": "error",
+        "count": 0
+      },
+      {
+        "code": "VoucherPerCustomerLimitExceeded",
+        "severity": "error",
+        "count": 0
+      },
+      {
+        "code": "VoucherReleaseWithoutApprovedCancellation",
+        "severity": "error",
+        "count": 0
+      },
+      {
+        "code": "VoucherSnapshotTotalMismatch",
+        "severity": "error",
+        "count": 0
+      },
+      {
+        "code": "PublicVenueNoCoverImage",
+        "severity": "info",
+        "count": 1
+      },
+      {
+        "code": "UserRegistrationDateMissing",
+        "severity": "info",
+        "count": 59
+      },
+      {
+        "code": "PublicVenueHasNoActiveCourt",
+        "severity": "warning",
+        "count": 0
+      },
+      {
+        "code": "PublicVenueMissingAddressSportPhone",
+        "severity": "warning",
+        "count": 0
+      }
+    ],
+    "classification": {
+      "knownSeederIdentities": 8,
+      "testLabeledUserCandidates": 58,
+      "testLabeledVenueCandidates": 41,
+      "publiclyVisibleTestLabeledVenueCandidates": 0
+    },
+    "demoReadiness": [
+      {
+        "day": "2026-11-28",
+        "activePrimaryVenueBookings": 2,
+        "primaryVenueShifts": 3,
+        "enabledSocialEvents": 0,
+        "enabledTournamentEvents": 1
+      },
+      {
+        "day": "2026-11-29",
+        "activePrimaryVenueBookings": 2,
+        "primaryVenueShifts": 3,
+        "enabledSocialEvents": 0,
+        "enabledTournamentEvents": 1
+      }
+    ],
+    "latestMigration": "20261127215728_RoleCourtTypesStep7"
+  },
+  "files": {
+    "database": "SportMatchDb",
+    "roots": {
+      "uploads": "D:\\PTUDDD\\apiSportMatch\\SportMatchAPI\\App_Data\\uploads",
+      "bookingProofs": "D:\\PTUDDD\\apiSportMatch\\SportMatchAPI\\App_Data\\booking-proofs"
+    },
+    "checked": 148,
+    "byCategory": {
+      "media": 80,
+      "social": 30,
+      "tournament": 36,
+      "chat": 2
+    },
+    "issues": []
+  },
+  "repair": {
+    "bookingCount": 18,
+    "staleSlotsReplaced": 16,
+    "missingSlotsAdded": 2,
+    "slotsBefore": 78,
+    "slotsAfter": 80,
+    "onlyChangedTable": "dbo.BookingSlots",
+    "unchangedBusinessTables": 55,
+    "backup": "D:\\PTUDDD\\SportMatch_Backups\\SportMatch_Before_Step8SlotRepair_20261128_8a1629d1d2a740e68384fc9b71d0614d.bak",
+    "backupCopyOnlyChecksums": true,
+    "backupVerifyOnly": "passed",
+    "dbccCheckDb": "no errors",
+    "beforeFingerprint": "C:\\Users\\Minh Phat\\Documents\\New project\\step8_acceptance\\business-before.txt",
+    "afterFingerprint": "C:\\Users\\Minh Phat\\Documents\\New project\\step8_acceptance\\business-after.txt"
+  },
+  "manual": {
+    "status": "not yet verified on real devices",
+    "checklist": "MANUAL_CHECKLIST.md"
+  },
+  "schemaChanged": false,
+  "applicationBusinessLogicChanged": false
+}

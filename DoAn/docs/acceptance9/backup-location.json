@@ -1,0 +1,26 @@
+{
+  "created": "2026-11-27",
+  "backup_directory": "D:\\PTUDDD\\SportMatch_Backups\\acceptance9_20261127_51f6cdde",
+  "sql_copy_only": true,
+  "verifyonly": true,
+  "isolated_restore": true,
+  "restored_migrations": 23,
+  "media_files": 160,
+  "files": [
+    {
+      "name": "SportMatchDb.bak",
+      "bytes": 22111744,
+      "sha256": "27b60dbe53a98936bd43560db2427b3f72152e165a40d2a859cf067d4f64d946"
+    },
+    {
+      "name": "uploads.zip",
+      "bytes": 105576,
+      "sha256": "2e625314be7e3e422b7a7417380a05b896eeebfa6db2e728208481a379fdca16"
+    }
+  ],
+  "notes": [
+    "Local private backup; do not commit or publish.",
+    "Live SQL credentials and Firebase service-account keys are deliberately excluded. Reconfigure them separately on another computer.",
+    "SQL backup captured after business acceptance; subsequent checks used isolated test fixtures."
+  ]
+}
