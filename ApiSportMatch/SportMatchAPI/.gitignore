@@ -1,0 +1,16 @@
+bin/
+obj/
+.vs/
+*.csproj.user
+appsettings.json
+appsettings.Development.json
+appsettings.*.local.json
+*.bak
+*.log
+.tools/
+.tmp/
+
+App_Data/
+
+*service-account*.json
+*firebase-adminsdk*.json
